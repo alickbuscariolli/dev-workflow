@@ -1,0 +1,20 @@
+{
+  "name": "dev-workflow",
+  "version": "1.0.0",
+  "description": "A structured 7-phase development workflow for Cursor. Language-agnostic. Orchestrates planning, implementation, code review, refactoring, and QA into a single repeatable process that works with any tech stack.",
+  "author": {
+    "name": "Alick Buscariolli"
+  },
+  "license": "MIT",
+  "keywords": [
+    "workflow",
+    "code-review",
+    "refactor",
+    "qa",
+    "testing",
+    "development",
+    "planning",
+    "agent"
+  ],
+  "logo": "assets/logo.svg"
+}

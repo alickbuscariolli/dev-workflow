@@ -1,0 +1,17 @@
+---
+description: Project-specific coding conventions. This is a placeholder -- run the adapt-workflow skill to auto-generate conventions for your project.
+alwaysApply: false
+globs: "**/*"
+---
+
+# Project Conventions
+
+This file is a placeholder. Run the **adapt-workflow** skill to auto-detect your project's tech stack and generate conventions tailored to your codebase.
+
+To generate conventions, type in Cursor Agent chat:
+
+```
+adapt workflow
+```
+
+The skill will scan your project, detect the language, framework, patterns, and naming conventions, then rewrite this file with project-specific rules.
